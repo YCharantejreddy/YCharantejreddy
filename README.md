@@ -8,9 +8,9 @@ I build AI agents in Python with LangGraph and Amazon Bedrock. I’m especially 
 
 ## Explore my personal and academic work
 
-- **Multilingual text summarization** — Explore the Flask application, sample outputs and research paper together. Start with the examples to see which details survive compression.
-- **Text summarization pipeline** — Follow the path from research notebooks to a configurable Python package and a containerized application.
-- **Network traffic classification** — Compare the notebook with the project report to see how I approached distinguishing benign and malicious traffic in an SDN dataset.
+- **[Multilingual text summarization](https://github.com/YCharantejreddy/Multi-Lingual-Text-Summarization-Using-Spacy-in-NLP)** — Explore the Flask application, sample outputs and research paper together. Start with the examples to see which details survive compression.
+- **[Text summarization pipeline](https://github.com/YCharantejreddy/text-summarization-pipeline)** — Follow this tutorial-based project from research notebooks to a configurable Python package and a containerized application.
+- **[Network traffic classification](https://github.com/YCharantejreddy/sdn-traffic-classification)** — Compare the notebook with the project report to see how I approached distinguishing benign and malicious traffic in an SDN dataset.
 
 ## Engineering interests
 
