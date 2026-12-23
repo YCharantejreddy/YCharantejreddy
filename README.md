@@ -6,7 +6,15 @@ I build AI agents that investigate cloud incidents and help reviewers trace data
 
 [Interactive portfolio](https://yanamalacharantejreddysportfoliosite.netlify.app/#projects) · [Résumé (PDF)](https://yanamalacharantejreddysportfoliosite.netlify.app/Charan_Tej_Reddy_Generative_AI_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/yanamalacharantejreddy/)
 
-## Public projects
+## Independent projects
+
+These Python prototypes use synthetic data. The example pages show recorded runs. Each repository includes tests and Docker instructions.
+
+- **[Cloud Recovery Agent](https://github.com/YCharantejreddy/cloud-recovery-agent)** · [Examples](https://yanamalacharantejreddysportfoliosite.netlify.app/cloud-recovery-agent.html) — Resume an approved incident and replay it without duplicating simulated operations.
+- **[Policy RAG & Evaluation](https://github.com/YCharantejreddy/policy-rag-evaluation)** · [Examples](https://yanamalacharantejreddysportfoliosite.netlify.app/policy-rag-evaluation.html) — Inspect retrieved rules, compare tenants and see where a keyword-based ranking misses a paraphrase.
+- **[Multi-Agent Release Review](https://github.com/YCharantejreddy/multi-agent-release-review)** · [Examples](https://yanamalacharantejreddysportfoliosite.netlify.app/multi-agent-release-review.html) — Compare timeout, retry and escalation decisions from parallel workers.
+
+## More public projects
 
 | Project | What to explore |
 | --- | --- |
