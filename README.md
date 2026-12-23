@@ -2,24 +2,35 @@
 
 **Generative AI Engineer at Tata Consultancy Services · Hyderabad, India**
 
-I build AI agents in Python with LangGraph and Amazon Bedrock. I’m especially interested in how to tell when an agent has enough evidence to act, when it should ask for help, and how to test both paths.
+I build AI agents that investigate cloud incidents and help reviewers trace database activity to policy rules. My focus is deciding when an agent can act, when it needs approval and how it recovers after a failed step.
 
-[LinkedIn](https://www.linkedin.com/in/yanamalacharantejreddy/) · [Portfolio](https://yanamalacharantejreddysportfoliosite.netlify.app/)
+[Interactive portfolio](https://yanamalacharantejreddysportfoliosite.netlify.app/#projects) · [Résumé (PDF)](https://yanamalacharantejreddysportfoliosite.netlify.app/Charan_Tej_Reddy_Generative_AI_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/yanamalacharantejreddy/)
 
-## Explore my personal and academic work
+## Public projects
 
-- **[Multilingual text summarization](https://github.com/YCharantejreddy/Multi-Lingual-Text-Summarization-Using-Spacy-in-NLP)** — Explore the Flask application, sample outputs and research paper together. Start with the examples to see which details survive compression.
-- **[Text summarization pipeline](https://github.com/YCharantejreddy/text-summarization-pipeline)** — Follow this tutorial-based project from research notebooks to a configurable Python package and a containerized application.
-- **[Network traffic classification](https://github.com/YCharantejreddy/sdn-traffic-classification)** — Compare the notebook with the project report to see how I approached distinguishing benign and malicious traffic in an SDN dataset.
+| Project | What to explore |
+| --- | --- |
+| [CogniAzure · Azure AI toolkit](https://github.com/YCharantejreddy/azure-ai-mega-toolkit) | Compare summaries, translations and sentiment analysis in one Flask app. |
+| [Multilingual extractive summarisation](https://github.com/YCharantejreddy/Multi-Lingual-Text-Summarization-Using-Spacy-in-NLP) | Trace selected sentences back to the original text in four languages. Includes examples and the research paper. |
+| [T5 summarisation API](https://github.com/YCharantejreddy/multilingual-summarizer) | Compare generated summaries with the extractive approach. Includes account history and PDF export. |
+| [Text summarisation pipeline](https://github.com/YCharantejreddy/text-summarization-pipeline) | Follow a tutorial-based implementation from notebooks to a configurable Python package and Docker application. |
 
-## Engineering interests
+## Production AI Projects at TCS
 
-- **Retrieval** — Testing whether a RAG system retrieves useful evidence before judging the generated answer.
-- **Agent reliability** — Evaluating tool selection, tracing failures and designing guardrails for multi-step workflows.
-- **Interoperability** — Connecting agents and tools through MCP and A2A.
+**Agentic AI for Cloud Operations & EC2 Recovery**  
+I used LangGraph checkpoints to pause for approval and request IDs to prevent duplicate snapshots. Our team estimated **84% less manual effort and 73% lower costs** compared with manual handling.
+
+**Enterprise Multi-Agent AI Platform**  
+I connected six workflows to Amazon Bedrock AgentCore through FastAPI. The platform runs **20+ concurrent workers** on ECS with Fargate.
+
+**Enterprise RAG for Database Compliance Audits**  
+I combined Amazon Titan embeddings with tenant-scoped OpenSearch retrieval so reviewers can check the source rule behind each finding.
+
+[Explore eight scenarios with fictional data](https://yanamalacharantejreddysportfoliosite.netlify.app/#projects). Employer and client code stays private.
 
 ## Credentials
 
-AWS Partner: Forward Deployed Engineer (FDE) – Validated · AWS Certified Machine Learning Engineer – Associate · Claude Certified Architect – Foundations
-
-My public repositories contain personal and academic work. Employer and client implementations stay private.
+- [AWS Partner: Forward Deployed Engineer (FDE) – Validated](https://www.credly.com/badges/113c9a30-43b8-40d8-812a-c8395afe4369)
+- [Claude Certified Architect – Foundations](https://www.credly.com/badges/37c9a1a8-5647-401f-955a-f4ea23159c15)
+- [AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/60357495-dd3f-48a4-bbd7-fc1cffa6ce04)
+- [ServiceNow Certified Application Developer](https://www.credly.com/badges/9e159292-3676-4340-8851-d319ecddf35f)
